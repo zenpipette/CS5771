@@ -1,1 +1,1 @@
-This is a read me file. Cheers.
+This is my GitHub repository for CS5771.
